@@ -6,7 +6,7 @@ App Android sencilla que hice durante el ciclo de DAM y subí en octubre de 2022
 
 - Escrita en Kotlin, con un solo `MainActivity` y el diseño en `activity_main.xml` usando ConstraintLayout.
 - Textos en inglés y español (`values` y `values-es`), con tema claro y oscuro.
-- `minSdk 21`, `compileSdk 32`.
+- `minSdk 21`, `compileSdk 33`.
 
 ## Cómo abrirla
 
@@ -26,7 +26,7 @@ A simple Android app I made during my DAM vocational course and uploaded in Octo
 
 - Written in Kotlin, with a single `MainActivity` and the layout in `activity_main.xml` using ConstraintLayout.
 - Strings in English and Spanish (`values` and `values-es`), with light and dark themes.
-- `minSdk 21`, `compileSdk 32`.
+- `minSdk 21`, `compileSdk 33`.
 
 ## Opening it
 
